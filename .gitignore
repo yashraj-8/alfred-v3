@@ -1,0 +1,24 @@
+# Virtual environment
+alfred-env/
+venv/
+__pycache__/
+
+# Python cache
+*.pyc
+
+# Secrets
+.env
+*.json
+state.json
+alfred_memory.json
+
+# Models
+models/
+*.gguf
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
